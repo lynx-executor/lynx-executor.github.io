@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lynx Executor | Windows Roblox Executor with Multi-Instance and Luau Projects</title>
+
+<meta name="description" content="Lynx Executor is a Windows Roblox scripting tool with a built-in emulator, Luau editor, multi-instance support, decompiler, Script Hub, and project tools.">
+
+<meta name="keywords" content="Lynx Executor, Lynx Roblox Executor, Roblox Luau Executor, Lynx Script Hub, Multi Instance Executor, Windows Roblox Tool">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Lynx Executor">
+<meta name="theme-color" content="#050816">
+<meta name="google-site-verification" content="vvsUB1d8eTWeiZpattI-kX8cWSgs_U5B8dqjaX50AxM" />
+
+<link rel="canonical" href="https://lynx-executor.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lynx Executor Download for Windows">
+<meta property="og:description" content="Discover Lynx Executor for Windows, including its editor, built-in emulator, multi-instance workflow, projects, and official documentation.">
+<meta property="og:url" content="https://lynx-executor.github.io/">
+<meta property="og:image" content="https://lynx-executor.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lynx Executor Download">
+<meta name="twitter:description" content="Discover Lynx Executor for Windows, including its editor, built-in emulator, multi-instance workflow, projects, and official documentation.">
+<meta name="twitter:image" content="https://lynx-executor.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"Lynx Executor",
+  "applicationCategory":"DeveloperApplication",
+  "operatingSystem":"Windows 10, Windows 11",
+  "description":"Lynx Executor is a Windows Roblox scripting tool with a built-in emulator, Luau editor, multi-instance support, decompiler, Script Hub, and project tools.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"USD"
+  },
+  "url":"https://lynx-executor.github.io/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#050816;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#34d39935,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#05966935,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(5,8,22,.8);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#86efac,#2dd4bf);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#dbeafe;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffffff;
+}
+
+.download-btn{
+  background:linear-gradient(135deg,#34d399,#059669);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(52,211,153,.35);
+}
+
+.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}
+
+.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}
+
+.gradient{
+  background:linear-gradient(to right,#86efac,#2dd4bf);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary{
+  background:linear-gradient(135deg,#34d399,#059669);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(52,211,153,.35);
+}
+
+.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+}
+
+.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#34d399;
+}
+
+.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+}
+
+section{
+  padding:100px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}
+
+.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  border-color:#059669;
+}
+
+.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+}
+
+.feature p{
+  color:#cbd5e1;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}
+
+.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+}
+
+.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:#ffffff12;
+}
+
+.faq{
+  max-width:900px;
+  margin:auto;
+}
+
+.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}
+
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(255,255,255,.08);
+  text-align:center;
+  color:#94a3b8;
+}
+
+.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#34d399,#059669);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(52,211,153,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+Lynx Executor
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+
+<a href="https://drive.proton.me/urls/3M7VED7WCG#jRXPO4qN8cBw">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Download <span class="gradient">Lynx Executor</span><br>
+For Windows
+</h1>
+
+<p>Lynx is a Windows Luau scripting application for Roblox. Its official documentation describes a built-in emulator, a code editor, multi-instance client management, decompilation, a Script Hub, and project tools with local Git history. Check the official documentation for supported builds and current requirements.</p>
+
+<div class="hero-buttons">
+
+<a href="https://drive.proton.me/urls/3M7VED7WCG#jRXPO4qN8cBw" class="btn primary">
+Download Lynx Executor
+</a>
+
+<a href="#features" class="btn secondary">
+Explore Features
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>Built-In Emulator</h3>
+<p>Loads with supported Roblox clients</p>
+</div>
+
+<div class="stat-card">
+<h3>Multi-Instance</h3>
+<p>Manage multiple client sessions</p>
+</div>
+
+<div class="stat-card">
+<h3>Luau Projects</h3>
+<p>Project tools with local Git history</p>
+</div>
+
+<div class="stat-card">
+<h3>Windows</h3>
+<p>Windows 10 & 11, x64</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">Lynx Executor Features</h2>
+
+<p class="section-sub">Lynx presents its editor, client management, and project workflow in one Windows application. The overview below follows the capabilities described in its official site and documentation.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Built-In Emulator</h3>
+
+<p>Lynx documentation describes an emulator that loads with a Roblox client, so the application can list and manage connected clients.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Luau Editor</h3>
+
+<p>The desktop application includes an editor for writing and organizing Luau scripts, with output and file-management features.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Multi-Instance Workflow</h3>
+
+<p>The official documentation describes managing multiple Roblox clients from one list and choosing which clients receive a script.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Decompiler</h3>
+
+<p>Lynx documents a decompile feature for turning LocalScript or ModuleScript content into readable Luau for inspection.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Script Hub</h3>
+
+<p>The product describes searching supported community script sources from within the application.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Projects & Git</h3>
+
+<p>Lynx lists project features including a file tree, build step, Quick Open, Find in Files, and local Git history with diffs.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">What Is Lynx Executor?</h2>
+
+<p class="section-sub">Lynx is a Windows Roblox scripting application with an editor and a companion module that works with the Roblox client. Its official documentation describes an emulator, multi-instance client management, decompilation, a Script Hub, auto-execute options, and project tooling.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Windows 10 & 11</h3>
+
+<p>The official Lynx website lists Windows 10 and 11 on x64 as its supported desktop platform.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Integrated Workspace</h3>
+
+<p>The application combines an editor, client list, files, projects, settings, and output in one interface.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Developer Tools</h3>
+
+<p>Project navigation and local Git history are included in the feature set described by the official site.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">How To Install Lynx Executor</h2>
+
+<p class="section-sub">Lynx’s official documentation provides the current installation and setup instructions. Use those instructions because account, license, and client requirements may change.</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+<h3>Check Official Requirements</h3>
+
+<p>Read the Lynx documentation for supported Windows versions, Roblox builds, and current installation requirements.</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+<h3>Obtain A License Through Official Channels</h3>
+
+<p>The official documentation describes a license and account workflow. Confirm current terms and authorized resellers on the official site.</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+<h3>Download The Application</h3>
+
+<p>Use the official Lynx website or dashboard to obtain the current Windows application.</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+<h3>Follow The Quick Start</h3>
+
+<p>Use the official quick-start guide to configure the application and understand its editor and client list.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Why Users Choose Lynx Executor</h2>
+
+<p class="section-sub">Lynx emphasizes an integrated scripting workspace rather than a minimal editor alone. Its documented features include client management, a Script Hub, project navigation, and local Git history.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Integrated Client List</h3>
+
+<p>The documentation describes a single list for viewing and managing connected Roblox clients.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Project Workflow</h3>
+
+<p>File trees, search, build steps, and local Git history support a more organized scripting workflow.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>One-Time License Option</h3>
+
+<p>The official site describes lifetime licensing. Check the current license terms and reseller information before purchase.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Common Lynx Executor Considerations</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>License & Device Binding</h3>
+
+<p>The documentation describes a license activation process and device binding. Review current reset and transfer rules.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Antivirus Warnings</h3>
+
+<p>Software that loads code into another process may trigger security tools. Verify the download and review warnings carefully.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Roblox Build Matching</h3>
+
+<p>The Lynx module must match the Roblox build. Consult the official status and update documentation after client updates.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Is Lynx Executor Safe?</h2>
+
+<p class="section-sub">Lynx is independent third-party software. Download it only through official channels, review scripts before use, and understand that third-party executor use can violate Roblox rules or lead to account moderation.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Official Dashboard</h3>
+
+<p>Use the official Lynx website or dashboard for application downloads and license management.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Platform Rules</h3>
+
+<p>Third-party executors may violate Roblox Terms of Use. Account enforcement is possible, and no tool can guarantee a ban-free experience.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Review Scripts</h3>
+
+<p>Inspect code and verify its source before running it. Community script listings are not a guarantee of safety.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">Does Lynx support Windows 11?
+<span>+</span></div>
+
+<div class="faq-answer">The official site lists Windows 10 and 11 on x64. Check the current system requirements for any changes.</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">Does Lynx support multiple clients?
+<span>+</span></div>
+
+<div class="faq-answer">Yes. Multi-instance client management is documented as one of Lynx’s core features.</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">Does Lynx use a lifetime license?
+<span>+</span></div>
+
+<div class="faq-answer">The official site describes a lifetime license option. Confirm current pricing and reseller terms before purchasing.</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">What happens after a Roblox update?
+<span>+</span></div>
+
+<div class="faq-answer">The Lynx module must match the Roblox client build. Check the official status and update documentation for current compatibility.</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Disclaimer</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>Lynx is an independent third-party Roblox scripting utility. This website is not affiliated with, endorsed by, or associated with Roblox Corporation or the developers of Lynx.</p>
+
+<br>
+
+<p>Roblox is a registered trademark of Roblox Corporation. Users are solely responsible for how they use Lynx and any scripts used with the software. Third-party tools may violate Roblox's Terms of Use.</p>
+
+<br>
+
+<p>Downloading files from unofficial or modified sources may expose users to security risks. Always verify downloads through official channels.</p>
+
+<br>
+
+<p>The information provided on this website is for informational purposes only. Compatibility, functionality, licensing, and availability may change without notice.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>© 2026 Lynx Executor. All Rights Reserved.</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://drive.proton.me/urls/3M7VED7WCG#jRXPO4qN8cBw">
+Download Lynx
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
